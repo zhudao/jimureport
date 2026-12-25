@@ -4,20 +4,19 @@
 
 # JimuReport — Free & Open-Source Reporting and BI Tool
 
-v2.5.6.1 | 2026-11-02
+v2.6.0 | 2026-12-25
 
 
 [![](https://img.shields.io/badge/Author-北京国炬信息技术-orange.svg)](https://guojusoft.com)
-[![](https://img.shields.io/badge/version-2.5.6.1-brightgreen.svg)](https://github.com/jeecgboot/JimuReport)
-[![](https://img.shields.io/badge/Blog-积木报表官网-blue.svg)](http://jimureport.com)
-[![](https://img.shields.io/badge/Docs-Documentation-9cf.svg)](https://help.jimureport.com)
-[![](https://img.shields.io/badge/Free-Commercial%20Use%20OK-success.svg)](https://jimureport.com/vip)
-[![](https://img.shields.io/badge/AI-Report%20%26%20Big%20Screen%20%26%20ChatBI-ff5722.svg)](https://jimureport.com/skills)
+[![](https://img.shields.io/badge/Website-JimuReport-blue.svg)](http://jimureport.com)
+[![](https://img.shields.io/badge/Docs-Guide-9cf.svg)](https://help.jimureport.com)
+[![](https://img.shields.io/badge/Free-Commercial%20Use-success.svg)](https://jimureport.com/vip)
+[![](https://img.shields.io/badge/AI-Report%20%26%20ChatBI-ff5722.svg)](https://jimureport.com/skills)
 [![GitHub stars](https://img.shields.io/github/stars/jeecgboot/JimuReport.svg?style=social&label=Stars)](https://github.com/jeecgboot/JimuReport)
 [![GitHub forks](https://img.shields.io/github/forks/jeecgboot/JimuReport.svg?style=social&label=Fork)](https://github.com/jeecgboot/JimuReport)
 
 > [!TIP]
-> **🚀 New: [Prompt2App](https://prompt2app.dev/?utm_source=github_jimureport&utm_medium=readme) — describe an app in one sentence, and AI builds the whole thing for you.** No coding needed, generated online and ready to use. [Try it free →](https://prompt2app.dev/?utm_source=github_jimureport&utm_medium=readme)
+> **🚀 New: [Prompt2App](https://prompt2app.dev/?utm_source=github_jimureport&utm_medium=readme) — one sentence in, a complete app out.** [Try it free →](https://prompt2app.dev/?utm_source=github_jimureport&utm_medium=readme)
 
 
 > **JimuReport: a free and open-source reporting and BI tool — visual report design, data big screens, dashboards, print design, and data entry in one place, plus Chat2BI intelligent Q&A; a free alternative to FineReport and RunQian Report. Generate reports and data screens from one sentence, refine them through conversational AI, design online in an Excel-like editor, and connect to Xinchuang / domestic data sources.** ✨
@@ -29,13 +28,13 @@ JimuReport is a **free and open-source reporting and BI tool** that brings visua
 
 **A reporting product built for the AI era**: generate reports, big screens, and portals from a single sentence, then modify reports and big screens through conversation — your hands are freed, and "I don't know how to use it" is no longer a problem!
 
-- **🤖 AI Assistant**: an AI entry built into the designer, ready once configured. Describe what you need in one sentence or upload a screenshot to generate reports, big screens, and dashboards; not satisfied? Just keep talking and the AI keeps refining.
-- **🖥️ Intelligent Big Screen**: generate a complete data big screen from one sentence — chart layout, color theme, and data binding done in one step; Word-like design with freely draggable components for fine-tuning.
-- **💬 Chat2BI Intelligent Q&A (JimuChatBI)**: the first free and open-source conversational BI — no SQL, no drag-and-drop configuration; ask a question and get tables, charts, and grouped summaries.
-- **🧩 AI Skills**: open-source Claude Code skills ([jeecgboot/skills](https://github.com/jeecgboot/skills)) for creating reports, big screens, dashboards, and ChatBI in natural language directly from Claude Code.
-- **📊 Excel-like Designer**: online drag-and-drop, WYSIWYG, with fine-grained control for complex reports.
-- **🏢 Enterprise Features**: grouping / cross-tab / master-detail reports, **multi-sheet reports**, data drill-down, **one-click printing**, form-overlay & invoice printing, **data filling**, **mobile reports**, QR/barcodes, and more.
-- **🌐 Full-Scenario Coverage**: big screens, dashboards, portals, and mobile — develop once, adapt everywhere; compatible with Xinchuang / domestic data sources.
+- **✨ AI Assistant**: an AI entry built into the designer, ready once configured. Describe what you need in one sentence or upload a screenshot to generate reports, big screens, and dashboards; not satisfied? Just keep talking and the AI keeps refining.
+- **🎨 Intelligent Big Screen**: generate a complete data big screen from one sentence — chart layout, color theme, and data binding done in one step; Word-like design with freely draggable components for fine-tuning.
+- **💡 Chat2BI Intelligent Q&A (JimuChatBI)**: the first free and open-source conversational BI — no SQL, no drag-and-drop configuration; ask a question and get tables, charts, and grouped summaries.
+- **⚡ AI Skills**: open-source Claude Code skills ([jeecgboot/skills](https://github.com/jeecgboot/skills)) for creating reports, big screens, dashboards, and ChatBI in natural language directly from Claude Code.
+- **📝 Excel-like Designer**: online drag-and-drop, WYSIWYG, with fine-grained control for complex reports.
+- **💎 Enterprise Features**: grouping / cross-tab / master-detail reports, **multi-sheet reports**, data drill-down, **one-click printing**, form-overlay & invoice printing, **data filling**, **mobile reports**, QR/barcodes, and more.
+- **🚀 Full-Scenario Coverage**: big screens, dashboards, portals, and mobile — develop once, adapt everywhere; compatible with Xinchuang / domestic data sources.
 
 > - **Open Source First** — building "professional, easy-to-use, AI-intelligent" data visualization reports, big screens, and portals
 > - **License** — free to use, commercial use allowed, source code not open
@@ -74,7 +73,7 @@ And with the arrival of the AI wave, JimuReport goes a step further by introduci
 
 > Supports quick integration into SpringBoot scaffold projects. SpringBoot4 requires JDK17+, SpringBoot2 requires JDK8+. See the [integration docs](https://help.jimureport.com/quick.html) for details.
 
-> ⚠️ **v2.5.4 introduces breaking changes to the signing mechanism. The following modules must be upgraded together**: JimuReport `2.5.4` + JimuBI `2.5.4` + JimuChatBI `1.2.0`. They share the same signing and encryption scheme; mismatched versions cause signature verification failures and datasource connection errors. Modules you have not integrated can be ignored.
+> ⚠️ **Signing changed in v2.5.4**: upgrade JimuReport and JimuBI together, with JimuChatBI `1.2.0`, or signature checks fail.
 
 #### Step 1: Add JimuReport Dependencies
 
@@ -84,13 +83,13 @@ And with the arrival of the AI wave, JimuReport goes a step further by introduci
  <dependency>
     <groupId>org.jeecgframework.jimureport</groupId>
     <artifactId>jimureport-spring-boot3-starter</artifactId>
-    <version>2.5.6.1</version>
+    <version>2.6.0</version>
  </dependency>
  <!-- MongoDB, Redis, and file dataset support package, add as needed -->
  <dependency>
     <groupId>org.jeecgframework.jimureport</groupId>
     <artifactId>jimureport-nosql-starter3</artifactId>
-    <version>2.3.0</version>
+    <version>2.6.0</version>
  </dependency>
  <!-- Backend export interface ECharts support package, add as needed -->
  <dependency>
@@ -106,7 +105,7 @@ And with the arrival of the AI wave, JimuReport goes a step further by introduci
  <dependency>
     <groupId>org.jeecgframework.jimureport</groupId>
     <artifactId>jimureport-spring-boot4-starter</artifactId>
-    <version>2.5.6.1</version>
+    <version>2.6.0</version>
  </dependency>
 ```
 
@@ -138,7 +137,7 @@ And with the arrival of the AI wave, JimuReport goes a step further by introduci
 <dependency>
   <groupId>org.jeecgframework.jimureport</groupId>
   <artifactId>jimubi-spring-boot3-starter</artifactId>
-  <version>2.5.6.1</version>
+  <version>2.6.0</version>
 </dependency>
 ```
 
@@ -148,7 +147,7 @@ And with the arrival of the AI wave, JimuReport goes a step further by introduci
 <dependency>
   <groupId>org.jeecgframework.jimureport</groupId>
   <artifactId>jimubi-spring-boot4-starter</artifactId>
-  <version>2.5.6.1</version>
+  <version>2.6.0</version>
 </dependency>
 ```
 
@@ -229,42 +228,9 @@ springboot3
 >
 > **🎉 JimuChatBI — the first free and open-source conversational intelligent data analytics product (Chat2BI)**: just tell AI what you need — tables, charts, and grouped summaries are generated automatically, handling complex reporting scenarios with ease; want a big screen, one sentence does that too, with conversational AI refinement and optimization. Welcome to the AI era of data analytics.
 
-#### 🚀 One-Click Install: Claude Code + JimuReport Skills
+#### 🚀 JimuReport Skills
 
-**Option 1: Install the full environment with a single command**
-
-Mirror-accelerated for users in China. Installs Node.js, Python 3.12+, Git, Claude Code, and JimuReport Skills in one go, and connects DeepSeek v4 as the model backend (billed per token, [bring your own API Key](https://platform.deepseek.com/api_keys)). Ready to use once it finishes.
-
-Windows (PowerShell):
-
-```
-irm https://www.qiaoqiaoyun.com/claude/boot.ps1 | iex
-```
-
-macOS / Linux:
-
-```
-curl -fsSL https://www.qiaoqiaoyun.com/claude/install-claude-code.sh | bash
-```
-
-**Option 2: Already have Claude Code, install Skills only**
-
-```
-git clone https://github.com/jeecgboot/skills.git ~/.claude/skills
-# Update: cd ~/.claude/skills && git pull
-```
-
-Once installed, open a new terminal and run `claude` to generate reports and big screens with natural language.
-
-> Skills repository: https://github.com/jeecgboot/skills · Skills website: https://jimureport.com/skills
-
-#### 📦 Skills Catalog
-
-| Skill | Purpose | One-Sentence Example |
-| --- | --- | --- |
-| `jimureport` | Generate a report from one sentence | Create a salary statistics report grouped by department |
-| `jimubi-bigscreen` | Generate a big screen from one sentence | Create a smart logistics monitoring big screen |
-| `jimubi-dashboard` | Generate a dashboard / portal from one sentence | Generate a sales operations KPI board |
+Generate reports, big screens, and dashboards from one sentence in Claude Code. Installation guide: [https://jimureport.com/skills](https://jimureport.com/skills)
 
 > Prompt examples: [AI Reports](https://help.jimureport.com/rumen/jimureport-prompts) · [AI Big Screens](https://help.jimureport.com/rumen/bigscreen-prompts)
 
@@ -298,7 +264,7 @@ For databases without provided scripts, refer to the [documentation](https://my.
 More feature list: [http://jimureport.com/plan](http://jimureport.com/plan)
 
 <details>
-<summary><b>📊 Report Designer Feature List (click to expand)</b></summary>
+<summary><b>Report Designer Feature List (click to expand)</b></summary>
 
 ```
 ├─Report Designer
@@ -417,7 +383,7 @@ More feature list: [http://jimureport.com/plan](http://jimureport.com/plan)
 </details>
 
 <details>
-<summary><b>📺 Big Screen Designer Feature List (click to expand)</b></summary>
+<summary><b>Big Screen Designer Feature List (click to expand)</b></summary>
 
 ```
 ├─Large Screen Designer
@@ -480,7 +446,7 @@ More feature list: [http://jimureport.com/plan](http://jimureport.com/plan)
 </details>
 
 <details>
-<summary><b>📈 Dashboard Designer Feature List (click to expand)</b></summary>
+<summary><b>Dashboard Designer Feature List (click to expand)</b></summary>
 
 ```
 ├─Dashboard Designer
